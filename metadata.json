@@ -1,0 +1,5 @@
+{
+  "name": "FlashGem Assistant",
+  "description": "A lightweight, lightning-fast AI chat assistant powered by Gemini 2.5 Flash. Supports text and image analysis.",
+  "requestFramePermissions": []
+}
